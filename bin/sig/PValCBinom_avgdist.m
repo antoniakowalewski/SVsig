@@ -76,7 +76,7 @@ rand_nnz = rand(length(high_k),1);
     %significance
     %pval_high0 = (1-binocdf(mfull_high-1,nume,p_high));
     
-pval_high0 = 1 - betacdf(p_high,mfull_high, nume + 1 - mfull_high,'upper');
+pval_high0 = betacdf(p_high,mfull_high, nume + 1 - mfull_high);  % lower tail of Beta(k,n+1-k) == P(Bin(n,p)>=k); avoids 1-x underflow
 
 %end
 toc
@@ -87,11 +87,11 @@ combined_pval=zeros(length(high_k),1);
 for c1=1:length(pval_high0)
     if t_dv(c1,2)>4
     chi_val = -2*(log(pval_high0(c1)) + log(t_dv(c1,1)));
-    combined_pval(c1) = 1 - chi2cdf(chi_val,4); 
+    combined_pval(c1) = chi2cdf(chi_val,4,'upper'); 
     else
     %combined_pval(c1) = pval_high0(c1); 
     chi_val = -2*(log(pval_high0(c1)) + log(t_dv(c1,1)));
-    combined_pval(c1) = 1 - chi2cdf(chi_val,4);    
+    combined_pval(c1) = chi2cdf(chi_val,4,'upper');    
     end
 
 end
