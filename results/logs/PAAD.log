@@ -151,13 +151,13 @@ approx_flag =
 
 calculating p-val for 60 tiles with zero events
 hi
-Elapsed time is 0.054475 seconds.
+Elapsed time is 0.047704 seconds.
 calculating p-val for 39 tiles with 1 event
-Elapsed time is 0.001060 seconds.
+Elapsed time is 0.001046 seconds.
 calculating support for 46 tiles with >1 events
-Elapsed time is 0.450163 seconds.
+Elapsed time is 0.357818 seconds.
 calculating p-val for 46 tiles with >1 events
-Elapsed time is 0.045676 seconds.
+Elapsed time is 0.040957 seconds.
 generating numeric hits table...
 
 warning: if this takes a long time, try changing the FDR threshold or the length of your bins.

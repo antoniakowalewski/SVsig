@@ -151,13 +151,13 @@ approx_flag =
 
 calculating p-val for 629650 tiles with zero events
 hi
-Elapsed time is 0.072662 seconds.
+Elapsed time is 0.065113 seconds.
 calculating p-val for 4083 tiles with 1 event
-Elapsed time is 0.001587 seconds.
+Elapsed time is 0.001519 seconds.
 calculating support for 1895 tiles with >1 events
-Elapsed time is 5.614335 seconds.
+Elapsed time is 4.295027 seconds.
 calculating p-val for 1895 tiles with >1 events
-Elapsed time is 4.153780 seconds.
+Elapsed time is 3.964867 seconds.
 generating numeric hits table...
 
 warning: if this takes a long time, try changing the FDR threshold or the length of your bins.
@@ -195,13 +195,13 @@ ans =
          1         {'TCGA-EO-A3KU-01A'}    {'(GUSBP4)'  }    {1x3  cell}    {'none'      }    {1x1  cell}    {'UCEC'}     342       6      5.8086e+07     {'+'}       343       6      6.0838e+07     {'-'}               0          0    1.9416e-06    "deletion"         9             36633         37562    {'tier 1'}
          1         {'TCGA-EY-A1GM-01A'}    {'(GUSBP4)'  }    {1x3  cell}    {'none'      }    {1x1  cell}    {'UCEC'}     342       6      5.7992e+07     {'+'}       343       6      6.0744e+07     {'-'}               0          0    1.9416e-06    "deletion"         9             36633         37562    {'tier 1'}
          1         {'TCGA-EY-A1GT-01A'}    {'(GUSBP4)'  }    {1x3  cell}    {'none'      }    {1x1  cell}    {'UCEC'}     342       6      5.7979e+07     {'-'}       343       6       6.073e+07     {'+'}               0          0    1.9416e-06    "tandem_dup"       9             36633         37562    {'tier 1'}
-         2         {'TCGA-AP-A1E0-01A'}    {'MTCH2'     }    {1x1  cell}    {'ZFP36L1'   }    {1x1  cell}    {'UCEC'}     616      11      4.7642e+07     {'-'}       756      14      6.8795e+07     {'-'}               0          0    4.8716e-07    "inter_chr"        7            9740.2        271.57    {'tier 1'}
-         2         {'TCGA-B5-A11I-01A'}    {'MTCH2'     }    {1x1  cell}    {'ZFP36L1'   }    {1x1  cell}    {'UCEC'}     616      11      4.7642e+07     {'-'}       756      14      6.8795e+07     {'-'}               0          0    4.8716e-07    "inter_chr"        7            9740.2        271.57    {'tier 1'}
-         2         {'TCGA-BS-A0TE-01A'}    {'MTCH2'     }    {1x1  cell}    {'ZFP36L1'   }    {1x1  cell}    {'UCEC'}     616      11      4.7642e+07     {'-'}       756      14      6.8795e+07     {'-'}               0          0    4.8716e-07    "inter_chr"        7            9740.2        271.57    {'tier 1'}
-         2         {'TCGA-D1-A0ZZ-01A'}    {'MTCH2'     }    {1x1  cell}    {'ZFP36L1'   }    {1x1  cell}    {'UCEC'}     616      11      4.7626e+07     {'+'}       756      14      6.8795e+07     {'+'}               0          0    4.8716e-07    "inter_chr"        7            9740.2        271.57    {'tier 1'}
-         2         {'TCGA-EC-A24G-01A'}    {'MTCH2'     }    {1x1  cell}    {'ZFP36L1'   }    {1x1  cell}    {'UCEC'}     616      11      4.7642e+07     {'-'}       756      14      6.8795e+07     {'-'}               0          0    4.8716e-07    "inter_chr"        7            9740.2        271.57    {'tier 1'}
-         2         {'TCGA-EY-A4KR-01A'}    {'MTCH2'     }    {1x1  cell}    {'ZFP36L1'   }    {1x1  cell}    {'UCEC'}     616      11      4.7642e+07     {'-'}       756      14      6.8795e+07     {'-'}               0          0    4.8716e-07    "inter_chr"        7            9740.2        271.57    {'tier 1'}
-         2         {'TCGA-K6-A3WQ-01A'}    {'MTCH2'     }    {1x1  cell}    {'ZFP36L1'   }    {1x1  cell}    {'UCEC'}     616      11      4.7619e+07     {'+'}       756      14      6.8795e+07     {'+'}               0          0    4.8716e-07    "inter_chr"        7            9740.2        271.57    {'tier 1'}
+         2         {'TCGA-AP-A1E0-01A'}    {'MTCH2'     }    {1x1  cell}    {'ZFP36L1'   }    {1x1  cell}    {'UCEC'}     616      11      4.7642e+07     {'-'}       756      14      6.8795e+07     {'-'}      3.4499e-37    8.7e-42    4.8716e-07    "inter_chr"        7            9740.2        271.57    {'tier 1'}
+         2         {'TCGA-B5-A11I-01A'}    {'MTCH2'     }    {1x1  cell}    {'ZFP36L1'   }    {1x1  cell}    {'UCEC'}     616      11      4.7642e+07     {'-'}       756      14      6.8795e+07     {'-'}      3.4499e-37    8.7e-42    4.8716e-07    "inter_chr"        7            9740.2        271.57    {'tier 1'}
+         2         {'TCGA-BS-A0TE-01A'}    {'MTCH2'     }    {1x1  cell}    {'ZFP36L1'   }    {1x1  cell}    {'UCEC'}     616      11      4.7642e+07     {'-'}       756      14      6.8795e+07     {'-'}      3.4499e-37    8.7e-42    4.8716e-07    "inter_chr"        7            9740.2        271.57    {'tier 1'}
+         2         {'TCGA-D1-A0ZZ-01A'}    {'MTCH2'     }    {1x1  cell}    {'ZFP36L1'   }    {1x1  cell}    {'UCEC'}     616      11      4.7626e+07     {'+'}       756      14      6.8795e+07     {'+'}      3.4499e-37    8.7e-42    4.8716e-07    "inter_chr"        7            9740.2        271.57    {'tier 1'}
+         2         {'TCGA-EC-A24G-01A'}    {'MTCH2'     }    {1x1  cell}    {'ZFP36L1'   }    {1x1  cell}    {'UCEC'}     616      11      4.7642e+07     {'-'}       756      14      6.8795e+07     {'-'}      3.4499e-37    8.7e-42    4.8716e-07    "inter_chr"        7            9740.2        271.57    {'tier 1'}
+         2         {'TCGA-EY-A4KR-01A'}    {'MTCH2'     }    {1x1  cell}    {'ZFP36L1'   }    {1x1  cell}    {'UCEC'}     616      11      4.7642e+07     {'-'}       756      14      6.8795e+07     {'-'}      3.4499e-37    8.7e-42    4.8716e-07    "inter_chr"        7            9740.2        271.57    {'tier 1'}
+         2         {'TCGA-K6-A3WQ-01A'}    {'MTCH2'     }    {1x1  cell}    {'ZFP36L1'   }    {1x1  cell}    {'UCEC'}     616      11      4.7619e+07     {'+'}       756      14      6.8795e+07     {'+'}      3.4499e-37    8.7e-42    4.8716e-07    "inter_chr"        7            9740.2        271.57    {'tier 1'}
          3         {'TCGA-D1-A3JQ-01A'}    {'(FHIT)'    }    {1x1  cell}    {'none'      }    {1x1  cell}    {'UCEC'}     191       3       5.974e+07     {'-'}       469       8      8.9012e+07     {'+'}       4.032e-05    9.6e-09    2.3717e-07    "inter_chr"        2            27.577        27.577    {'tier 1'}
          3         {'TCGA-FI-A2EX-01A'}    {'(FHIT)'    }    {1x1  cell}    {'none'      }    {1x1  cell}    {'UCEC'}     191       3       5.974e+07     {'-'}       469       8      8.9012e+07     {'+'}       4.032e-05    9.6e-09    2.3717e-07    "inter_chr"        2            27.577        27.577    {'tier 1'}
          4         {'TCGA-B5-A11I-01A'}    {'NPC1L1'    }    {1x1  cell}    {'ERG*'      }    {1x1  cell}    {'UCEC'}     393       7      4.4523e+07     {'+'}      1065      21      3.8508e+07     {'-'}      0.00010894    2.9e-08    1.2772e-07    "inter_chr"        2            403.76         159.1    {'tier 1'}
